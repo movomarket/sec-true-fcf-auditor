@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sec-true-fcf-auditor"
+version = "0.1.0"
+description = "Zero-dependency Python CLI for auditing US stock Headline FCF vs. SBC-Adjusted True Free Cash Flow (ex-SBC) and 10-Year Reverse DCF directly from official SEC EDGAR XBRL filings."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Movo Market", email = "hello@movo.market"}]
+keywords = ["sec-edgar", "xbrl", "free-cash-flow", "stock-based-compensation", "reverse-dcf", "value-investing", "finance", "quant"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.scripts]
+sec-true-fcf = "true_fcf_auditor:main"
+
+[project.urls]
+Homepage = "https://movo.market/tools/true-fcf-calculator"
+Repository = "https://github.com/movomarket/sec-true-fcf-auditor"
+"Web Calculator" = "https://movo.market/tools/true-fcf-calculator"
+"Live SEC Screener" = "https://movo.market/data/us-stocks-buy-zone"
+"Documentation" = "https://movo.market/guides/sbc-adjusted-true-free-cash-flow"
+
+[tool.setuptools]
+py-modules = ["true_fcf_auditor"]
